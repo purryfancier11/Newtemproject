@@ -1,0 +1,5 @@
+python -m venv herta
+
+
+이거 해야함
+herta\Scripts\activate
